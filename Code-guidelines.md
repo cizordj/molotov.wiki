@@ -40,3 +40,54 @@ Variables' name must be UPPERCASE and separated by underline in case of multiple
 
     VARIABLE="value"
     VARIABLE_WITH_ANOTHER_VALUE="another value"
+
+When referencing a variable you must to use quotes like this:
+
+    rm "$LIST_OF_FILES"
+    rmdir "$TARGET_DIRECTORY"
+
+It also applies to sub-function calls:
+    
+    MODULES="$(find_specific_modules)"
+
+Feel free to define constants and strings inside your functions, but please make sure these names are available and not being used by another function.
+
+## Braces positioning
+
+All functions' braces must be opened this way:
+
+    function foo(){
+        bar
+    }
+
+Period.
+That's that.
+End of story.
+
+## Reading order
+
+The code is read from top to bottom, that is why we must to sort our functions this way, our project tells a story and it must be read in the right direction. Always put your functions close to each other to avoid unnecessary scroll on the source code.
+
+## Comments
+
+Please do not write comments inside the code, nor comment out pieces of code. Your functions' name must be enough to express your feelings and if you can't do that then you shouldn't be here.
+
+Commented-out codes are the worst thing ever, we don't know if we can remove them or if they will be used later and please don't write Fix-mes or To-dos, instead, open an issue on GitHub or fork it.
+
+## Verbosity
+
+Our project follows the Unix philosophy: *Do one thing and do it well*. That is one of the main reasons why the project is not bloated with many features, the script is also quiet by default in order to sympathize with the Unix philosophy.
+
+When writing code for our project remember to make all programs work quietly, except when the *--verbose* flag is set, in this case you must to print custom messages telling the user what is being done or omit the *--quiet* option from programs whose output is useful.
+
+## Tabs, indentation and functions size
+
+Our tabs contains 4 spaces to prevent shell misinterpretation.
+
+The function size is still not decided.
+
+Do not use VIM automatic indentation (gg=G) as it breaks all code indentation.
+
+## Nvim parameters
+
+Sooner or later I'll post it.
