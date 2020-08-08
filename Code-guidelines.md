@@ -68,22 +68,22 @@ End of story.
 
 The code is read from top to bottom, that is why we must to sort our functions this way, our project tells a story and it must be read in the right direction. Always put your functions close to each other to avoid unnecessary scroll on the source code. The top of the source code must have the functions declarations and the bottom must have the function calls. Example:
 
-`makeDeviceBootable(){
-    clean_mbr_partition(){
-        # cleaning
-    }
-    install_extlinux(){
-        # bar
-    }
-    copy_syslinux_modules(){
-        # foo
-    }
+`makeDeviceBootable(){`
+    `clean_mbr_partition(){`
+        `# cleaning`
+    `}`
+    `install_extlinux(){`
+        `# bar`
+    `}`
+    `copy_syslinux_modules(){`
+        `# foo`
+    `}`
 
-    I_AM_A_STRING="string"
-    clean_mbr_partition    
-    install_extlinux
-    copy_syslinux_modules    
-}`
+    `I_AM_A_STRING="string"`
+    `clean_mbr_partition    `
+    `install_extlinux`
+    `copy_syslinux_modules    `
+`}`
 
 This way the person who wants to read the source code will look to the bottom of the function and the one who wants write source code will give his attention to the top of the function.
 
