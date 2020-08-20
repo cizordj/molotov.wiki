@@ -1,4 +1,4 @@
-In this project we will try to use exit codes to make it easier to debug _molotov_ or even to show appropriate messages in the front-end in case of errors. The range for custom exit codes starts from 64 to 113 as proposed by the author [here](https://www.tldp.org/LDP/abs/html/exitcodes.html). Not all codes are defined.
+In this project we will try to use exit codes to make it easier to debug _molotov_ or even to show appropriate messages in the front-end in case of errors. The range for custom exit codes starts from 64 to 113 as proposed by the author [here](https://www.tldp.org/LDP/abs/html/exitcodes.html).
 
 Here is the table for known codes:
 
