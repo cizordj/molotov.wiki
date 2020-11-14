@@ -8,8 +8,8 @@ The Molotov project aims to make it easy to create a bootable flash drive for Wi
 
 You can choose whether the flash drive will be bootable on CSM or UEFI devices.
 
-## Unsupported features
+## Unplanned features
 
 * Check if USB stick is big enough for the ISO image.
-* Different file systems.
-* Other Windows version other than 10.
+* Different file systems support.
+* Windows version other than 10.
