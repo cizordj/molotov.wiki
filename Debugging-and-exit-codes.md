@@ -5,8 +5,8 @@ Here is the table for known codes:
 | Exit code number | Meaning                    | Example                                                                         |
 |------------------|----------------------------|---------------------------------------------------------------------------------|
 | 0                | Success                    | It means that the script ran successfully                                       |
-| 1                | Internal error             | Some crucial command exited with the status 1, such as mkfs.ntfs or mount       |
-| 2                | Internal error             | Some crucial command exited with the status 2, such as mkfs.ntfs or mount       |
+| 1                | Internal error             | Some crucial command exited with the status 1, such as mkfs.ntfs or fdisk       |
+| 2                | Internal error             | Some crucial command exited with the status 2, such as mkfs.ntfs or fdisk       |
 | 64               | Unknown parameter          | ./molotov -u                                                                    |
 | 65               | Missing required arguments | It happens when the user omits either the -i or -d flag.                        |
 | 66               | Iso image not found        | When the user passes as argument a non-existent ISO image                       |
