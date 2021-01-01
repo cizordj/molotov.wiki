@@ -7,6 +7,7 @@ That said, these features won't be available:
 * Secure boot support.
 * Other boot-loader besides Grub.
 * Custom partition schemes.
-* UEFI+CSM
+* UEFI+CSM in the same drive
+* Check whether dependencies are installed or not
 
 However the source-code is free, you can customize it according to your needs.
